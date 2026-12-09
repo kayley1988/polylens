@@ -1,0 +1,23 @@
+# 运行时数据（数据库、音频缓存、临时文件）
+data/
+
+# 密钥
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 日志
+*.log
+out.log
+err.log
+pid.txt
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
